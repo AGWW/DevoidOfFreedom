@@ -2,7 +2,9 @@
 
 A top-down hack and slash I made in 2 days. You fight your way through enemies to reach the goal, switching between three weapons that each have their own main and alt attack.
 
-![Devoid Of Freedom gameplay](gameplay.gif)
+[![Devoid Of Freedom gameplay](gameplay.gif)](https://imgur.com/6KR1e24)
+
+That's only a short piece of it. You can watch the [full clip on Imgur](https://imgur.com/6KR1e24), and the rest of my game clips are in [my portfolio album](https://imgur.com/a/anand-gopal-portfolio-xwT8Q2M).
 
 ## Controls
 
